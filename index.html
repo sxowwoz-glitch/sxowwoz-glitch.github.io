@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>김선우 | 자기소개</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #ffffff; color: #382a12; font-family: system-ui, '맑은 고딕', sans-serif; line-height: 1.7; }
+    header { background: #f6cf50; color: #382a12; padding: 18px 20px; }
+    .wrap { max-width: 780px; margin: auto; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    nav a { color: #382a12; }
+    main { padding: 28px 16px; }
+    section { background: white; border: 1px solid #ead48c; border-radius: 14px; padding: 26px; margin-bottom: 16px; }
+    .intro { background: #fff0b3; }
+    h1, h2 { margin: 0 0 8px; line-height: 1.3; }
+    h1 { font-size: 2rem; }
+    p { margin: 8px 0; }
+    .label { color: #735100; font-weight: bold; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; }
+    dt { font-weight: bold; }
+    dd { margin: 0; }
+    summary { cursor: pointer; color: #735100; font-weight: bold; }
+    footer { text-align: center; padding: 0 16px 22px; }
+    footer a { color: #735100; }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <nav class="wrap" aria-label="페이지 메뉴">
+      <a href="#intro">자기소개</a>
+      <a href="#profile">기본 정보</a>
+      <a href="#project">과제 소개</a>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section id="intro" class="intro">
+      <p class="label">기초웹프로그래밍 · 개인 웹사이트</p>
+      <h1>안녕하세요, 김선우입니다.</h1>
+      <p>컴퓨터정보공학과 1학년입니다. 기초웹프로그래밍 과제로 저를 소개하는 웹페이지를 만들었습니다.</p>
+    </section>
+    <section id="profile">
+      <h2>기본 정보</h2>
+      <dl>
+        <dt>이름</dt><dd>김선우</dd>
+        <dt>학과</dt><dd>컴퓨터정보공학과</dd>
+        <dt>학번</dt><dd>2600042</dd>
+      </dl>
+    </section>
+    <section id="project">
+      <h2>과제 소개</h2>
+      <p>한 페이지에 자기소개와 기본 정보를 담았습니다. 위쪽 메뉴를 누르면 원하는 항목으로 이동할 수 있습니다.</p>
+      <details>
+        <summary>페이지를 어떻게 만들었나요?</summary>
+        <p>HTML로 제목과 내용을 나누고, CSS로 색과 여백을 정했습니다. 이 설명은 자바스크립트 없이 HTML의 details 태그로 열고 닫을 수 있습니다.</p>
+      </details>
+    </section>
+  </main>
+  <footer><a href="#top">맨 위로</a></footer>
+</body>
+</html>
