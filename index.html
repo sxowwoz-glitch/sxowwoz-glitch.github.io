@@ -51,12 +51,19 @@
     <section id="project">
       <h2>과제 소개</h2>
       <p>한 페이지에 자기소개와 기본 정보를 담았습니다. 위쪽 메뉴를 누르면 원하는 항목으로 이동할 수 있습니다.</p>
-      <details>
-        <summary>페이지를 어떻게 만들었나요?</summary>
-        <p>HTML로 제목과 내용을 나누고, CSS로 색과 여백을 정했습니다. 이 설명은 자바스크립트 없이 HTML의 details 태그로 열고 닫을 수 있습니다.</p>
-      </details>
+      <button type="button" id="toggle-description" aria-expanded="false" aria-controls="description">페이지를 어떻게 만들었나요?</button>
+      <p id="description" hidden>HTML로 내용의 구조를 만들고, CSS로 색과 여백을 정했습니다. JavaScript로 이 설명을 열고 닫습니다.</p>
     </section>
   </main>
   <footer><a href="#top">맨 위로</a></footer>
+  <script>
+    const button = document.getElementById('toggle-description');
+    const description = document.getElementById('description');
+
+    button.addEventListener('click', function () {
+      description.hidden = !description.hidden;
+      button.setAttribute('aria-expanded', String(!description.hidden));
+    });
+  </script>
 </body>
 </html>
